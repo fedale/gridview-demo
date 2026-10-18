@@ -14,6 +14,11 @@ flatpickr is only exercised by **date-type column filters** (Comment, Subscriber
 Tag/Category/Series/User in their functional-first form have no date filter, so the rest
 of the asset integration can proceed with flatpickr **stubbed out** and this handled later.
 
+> **Update (gridview-bundle 1.3):** `gridview.scss` no longer does `@use 'flatpickr/dist/flatpickr'`,
+> so the Sass stub below is gone from this app. The CSS steps of option A become: load
+> `flatpickr/dist/flatpickr.min.css` from the importmap (see the bundle's `docs/06_theming.md`,
+> "Building the stylesheet"). The JS steps are unchanged.
+
 ## Interim state (what the main work leaves in place)
 
 To unblock Sass compilation now, a **load path** points at `assets/styles/stubs/` containing an
