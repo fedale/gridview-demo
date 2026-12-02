@@ -80,6 +80,38 @@
             "ui-settings": {
                 "enabled": true,
                 "fetch": "lazy"
+            },
+            "collection": {
+                "enabled": true,
+                "fetch": "lazy"
+            },
+            "password-strength": {
+                "enabled": true,
+                "fetch": "lazy"
+            },
+            "password-reveal": {
+                "enabled": true,
+                "fetch": "lazy"
+            },
+            "conditional": {
+                "enabled": true,
+                "fetch": "lazy"
+            },
+            "dependent-select": {
+                "enabled": true,
+                "fetch": "lazy"
+            },
+            "media-list": {
+                "enabled": true,
+                "fetch": "lazy"
+            },
+            "tags": {
+                "enabled": true,
+                "fetch": "lazy"
+            },
+            "color": {
+                "enabled": true,
+                "fetch": "lazy"
             }
         },
         "@symfony/ux-turbo": {
