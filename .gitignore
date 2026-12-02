@@ -30,3 +30,12 @@
 
 # EasyAdmin shell CSS, copied by bin/sync-gridview-assets (reproducible)
 /assets/styles/ea/
+
+###> friendsofphp/php-cs-fixer ###
+/.php-cs-fixer.cache
+###< friendsofphp/php-cs-fixer ###
+
+# Asset copies left by earlier versions of bin/sync-gridview-assets (it now writes
+# to assets/styles/ea/); nothing reads them
+/assets/vendor-easyadmin/
+/assets/vendor-gridview/
